@@ -1,0 +1,5 @@
+{
+  "name": "Nutri",
+  "description": "End-to-end cloud kitchen management platform featuring licensing trackers, inventory sourcing, kitchen analytics, map dashboards, and community support.",
+  "requestFramePermissions": ["geolocation"]
+}
